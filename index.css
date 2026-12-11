@@ -1,0 +1,33 @@
+body{
+    background-image:url('Screenshot 2026-04-10 123106.png');
+    background-repeat:none ;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.login-box{
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.5);
+}
+h2{
+    background: black;
+    color: white;
+    padding: 1mm;
+    margin: 1cm;
+    border-radius: 50px;
+    border: 1px;
+    text-align: center;
+}
+.input-box{
+    width:2cm ;
+}
+.input-box input{
+    margin: 2mm;
+}
